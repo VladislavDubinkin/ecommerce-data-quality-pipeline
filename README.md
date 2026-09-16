@@ -40,7 +40,7 @@ All checks run locally and generate a comprehensive HTML report (Data Docs). Git
 
 ![dbt Lineage](docs/dbt_lineage_graph.jpg)
 
-Data lineage is automatically generated via `dbt docs generate`, tracing every column from raw source tables through staging models to business-ready marts. This enables transparent data domain ownership — exactly the practice required for the Data Asset Manager role at P&G.
+Data lineage is automatically generated via `dbt docs generate`, tracing every column from raw source tables through staging models to business-ready marts. This enables transparent data domain ownership.
 
 ## Dashboard
 
