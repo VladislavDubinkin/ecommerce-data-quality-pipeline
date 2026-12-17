@@ -2,7 +2,7 @@
 
 # E-Commerce Data Quality & Analytics Pipeline
 
-End-to-end data pipeline for retail analytics with automated data quality validation, lineage tracking, and business intelligence. Built using the Brazilian E-Commerce (Olist) public dataset — over 3 million records across 7 source tables.
+End-to-end data pipeline for retail analytics with automated data quality validation, lineage tracking, and business intelligence. Built using the Brazilian E-Commerce (Olist) public dataset — over 550k records across 7 source tables.
 
 ## Architecture
 
@@ -15,13 +15,12 @@ Raw CSV files are ingested into PostgreSQL, transformed via PySpark (equivalent 
 | Layer            | Technology                          |
 |------------------|--------------------------------------|
 | Ingestion        | Python, SQLAlchemy, pandas           |
-| Transformation   | PySpark (Azure Databricks-compatible)|
+| Transformation   | PySpark |
 | Data Modelling   | dbt — staging and mart layers with automated lineage |
 | Data Quality     | Great Expectations — 15+ expectations across 3 tables |
 | Analytics        | SQL (PostgreSQL) — 5 business views  |
 | BI               | Power BI — 5 visualizations          |
-| CI/CD            | GitHub Actions — SQL linting + GE validation |
-| Infrastructure   | Docker, Docker Compose               |
+| CI/CD            | GitHub Actions — SQL linting + expectation suite structure check |
 
 ## Data Quality
 
